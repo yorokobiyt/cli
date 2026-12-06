@@ -1,84 +1,76 @@
-# \# Yoro CLI
+# Yoro CLI
 
-# 
+A cross-platform developer toolkit built with Go, designed to simplify common development tasks.
 
-# A cross-platform developer toolkit built with Go.
+## Features
 
-# 
+| Feature | Description |
+|---|---|
+| **Project Inspector** | Detect project languages, frameworks, manifests and structure. |
+| **Environment Manager** | Compare environment files and validate required variables. |
+| **API Client** | Send HTTP requests and inspect responses. |
+| **Dependency Inspector** | Inspect project dependencies and versions. |
+| **Git Inspector** | View repository status and summary information. |
+| **Configuration Validator** | Validate and format JSON, YAML and TOML files. |
 
-# \## Features
+## Installation
 
-# 
+Download the latest pre-built binary from [GitHub Releases](https://github.com/yorokobiyt/cli/releases).
 
-# \- \*\*Project Inspector:\*\* Detect languages, frameworks and project manifests.
+You can also build Yoro CLI from source. See [Development](#development).
 
-# \- \*\*Environment Manager:\*\* Compare and validate environment files.
+## Usage
 
-# \- \*\*API Client:\*\* Send HTTP requests and inspect responses.
+```bash
+# Inspect a project
+yoro inspect .
 
-# \- \*\*Dependency Inspector:\*\* List project dependencies.
+# Check environment files
+yoro env check
 
-# \- \*\*Git Inspector:\*\* Summarize Git repository information.
+# Validate a configuration file
+yoro config validate config.yaml
 
-# \- \*\*Configuration Validator:\*\* Validate and format JSON, YAML and TOML files.
+# Send an HTTP request
+yoro request GET https://example.com
 
-# 
+# List project dependencies
+yoro deps list
 
-# \## Installation
+# View Git repository information
+yoro git summary
+```
 
-# 
+For a complete list of commands and options:
 
-# Download the latest binary from \[GitHub Releases](https://github.com/yorokobiyt/cli/releases).
+```bash
+yoro --help
+```
 
-# 
+## Development
 
-# \## Usage
+**Requirements:** Go and Git.
 
-# 
+Clone the repository:
 
-# ```bash
+```bash
+git clone https://github.com/yorokobiyt/cli.git
+cd cli
+```
 
-# yoro inspect .
+Download dependencies and build:
 
-# yoro env check
+```bash
+go mod tidy
+go build -o yoro .
+```
 
-# yoro config validate config.yaml
+Run tests:
 
-# yoro request GET https://example.com
+```bash
+go test ./...
+```
 
-# yoro deps list
+## License
 
-# yoro git summary
-
-# ```
-
-# 
-
-# Run `yoro --help` for all available commands.
-
-# 
-
-# \## Development
-
-# 
-
-# ```bash
-
-# git clone https://github.com/yorokobiyt/cli.git
-
-# cd cli
-
-# go mod tidy
-
-# go build -o yoro .
-
-# ```
-
-# 
-
-# \## License
-
-# 
-
-# MIT License. See \[LICENSE](LICENSE).
-
+Yoro CLI is licensed under the [MIT License](LICENSE).
