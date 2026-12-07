@@ -1,5 +1,10 @@
 # Yoro CLI
 
+> [!WARNING]
+> **macOS support is not yet available.**
+>
+> The macOS version is currently awaiting compatibility testing.
+> 
 A cross-platform developer toolkit built with Go, designed to simplify common development tasks.
 
 ## Features
