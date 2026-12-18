@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/yorokobi/yoro-cli/internal/deps"
+	"github.com/yorokobiyt/cli/internal/deps"
 )
 
 var Cmd = &cobra.Command{Use: "deps", Short: "Inspect dependencies"}
